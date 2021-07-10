@@ -9,6 +9,9 @@ The following languages have offensive words included in the blacklist:
 | Afrikaans
 | Afrikaans
 |-
+| العربية
+| Arabic
+|-
 | Čestina
 | Czech
 |-
@@ -30,6 +33,9 @@ The following languages have offensive words included in the blacklist:
 | Esperanto
 | Esperanto
 |-
+| فارسی
+| Persian
+|-
 | Français
 | French
 |-
@@ -38,6 +44,12 @@ The following languages have offensive words included in the blacklist:
 |-
 | Gàidhlig
 | Scots Gaelic
+|-
+| 廣東話
+| Cantonese
+|-
+| עִברִית
+| Hebrew
 |-
 | Hindee (Laitin) / हिंदी (लैटिन)
 | Hindi (Latin)
@@ -57,6 +69,9 @@ The following languages have offensive words included in the blacklist:
 | Nederlands
 | Dutch
 |-
+| नेपाली
+| Nepali
+|-
 | Norsk
 | Norwegian
 |-
@@ -66,17 +81,26 @@ The following languages have offensive words included in the blacklist:
 | Português
 | Portuguese
 |-
+| русский
+| Russian
+|-
 | Suomi
 | Finnish
 |-
 | Svenska
 | Swedish
 |-
+| தமிழ்
+| Tamil
+|-
+| தமிழ் (லத்தீன் ஸ்கிரிப்ட்) / Tamiḻ (lattīṉ skiripṭ)
+| Tamil (Latin script)
+|-
 | Türkçe
 | Turkish
 |-
-| 廣東話
-| Cantonese
+| יידיש
+| Yiddish
 |-
 | 中文
 | Mandarin Chinese 

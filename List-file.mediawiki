@@ -63,9 +63,6 @@ The following languages have offensive words included in the blacklist:
 | 日本語
 | Japanese
 |-
-| Kabyle
-| Kabyle
-|-
 | Magyar
 | Hungarian
 |-
@@ -98,6 +95,9 @@ The following languages have offensive words included in the blacklist:
 |-
 | தமிழ் (லத்தீன் ஸ்கிரிப்ட்) / Tamiḻ (lattīṉ skiripṭ)
 | Tamil (Latin script)
+|-
+| Taqbaylit
+| Kabyle
 |-
 | tlhIngan Hol / 
 | Klingon

@@ -75,8 +75,11 @@ The following languages have offensive words included in the blacklist:
 | नेपाली
 | Nepali
 |-
-| Norsk
-| Norwegian
+| Norsk Bokmål
+| Norwegian Bokmål
+|-
+| Norsk Nynorsk
+| Norwegian Nynorsk
 |-
 | Polski
 | Polish

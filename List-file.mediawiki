@@ -33,11 +33,20 @@ The following languages have offensive words included in the blacklist:
 | Français
 | French
 |-
-| Hindee (Latin)
+| Gaelige
+| Irish
+|-
+| Gàidhlig
+| Scots Gaelic
+|-
+| Hindee (Laitin) / हिंदी (लैटिन)
 | Hindi (Latin)
 |-
 | Italiano
 | Italian
+|-
+| 日本語
+| Japanese
 |-
 | Kabyle
 | Kabyle
@@ -57,9 +66,18 @@ The following languages have offensive words included in the blacklist:
 | Português
 | Portuguese
 |-
+| Suomi
+| Finnish
+|-
 | Svenska
 | Swedish
 |-
 | Türkçe
 | Turkish
+|-
+| 廣東話
+| Cantonese
+|-
+| 中文
+| Mandarin Chinese 
 |}

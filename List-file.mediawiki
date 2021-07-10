@@ -6,6 +6,9 @@ The following languages have offensive words included in the blacklist:
 ! Language name (local)
 ! Language name (English)
 |-
+| Ænglisc
+| Old English
+|-
 | Afrikaans
 | Afrikaans
 |-
@@ -95,6 +98,9 @@ The following languages have offensive words included in the blacklist:
 |-
 | தமிழ் (லத்தீன் ஸ்கிரிப்ட்) / Tamiḻ (lattīṉ skiripṭ)
 | Tamil (Latin script)
+|-
+| tlhIngan Hol / 
+| Klingon
 |-
 | Türkçe
 | Turkish

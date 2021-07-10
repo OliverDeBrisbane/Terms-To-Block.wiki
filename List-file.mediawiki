@@ -1,3 +1,65 @@
 The list file is used to blacklist general offensive terms. It includes over 1,000 words from many different languages.
 
 == Languages ==
+The following languages have offensive words included in the blacklist:
+{| class="wikitable"
+! Language name (local)
+! Language name (English)
+|-
+| Afrikaans
+| Afrikaans
+|-
+| Čestina
+| Czech
+|-
+| Cymraeg
+| Welsh
+|-
+| Dansk
+| Danish
+|-
+| Deutsch
+| German
+|-
+| English
+| English
+|-
+| Español
+| Spanish
+|-
+| Esperanto
+| Esperanto
+|-
+| Français
+| French
+|-
+| Hindee (Latin)
+| Hindi (Latin)
+|-
+| Italiano
+| Italian
+|-
+| Kabyle
+| Kabyle
+|-
+| Magyar
+| Hungarian
+|-
+| Nederlands
+| Dutch
+|-
+| Norsk
+| Norwegian
+|-
+| Polski
+| Polish
+|-
+| Português
+| Portuguese
+|-
+| Svenska
+| Swedish
+|-
+| Türkçe
+| Turkish
+|}

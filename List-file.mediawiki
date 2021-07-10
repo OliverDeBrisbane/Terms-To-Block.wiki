@@ -63,6 +63,9 @@ The following languages have offensive words included in the blacklist:
 | 日本語
 | Japanese
 |-
+| 한국어
+| Korean
+|-
 | Magyar
 | Hungarian
 |-
